@@ -1,0 +1,9 @@
+{
+  "id": "NEW-006",
+  "title": "Nobody can log in",
+  "source": "support",
+  "reporter": "support-lead-omar",
+  "reported_at": "2026-12-18T10:05:00Z",
+  "service": null,
+  "description": "Support queue exploding: nobody can log in, customers in EU, US and India all report a 'sign in failed' error since roughly 09:50 UTC. Social media is noticing."
+}

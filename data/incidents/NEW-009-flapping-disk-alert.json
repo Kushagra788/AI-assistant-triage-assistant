@@ -1,0 +1,13 @@
+{
+  "id": "NEW-009",
+  "title": "[FIRING] DiskUsageHigh worker-7 /tmp 81%",
+  "source": "alert",
+  "reporter": "alertmanager",
+  "reported_at": "2026-12-18T10:25:00Z",
+  "service": "batch-workers",
+  "description": "Alert DiskUsageHigh firing on worker-7: /tmp at 81% (threshold 80%).",
+  "alert": {
+    "name": "DiskUsageHigh",
+    "fingerprint": "batch-workers:DiskUsageHigh:worker-7"
+  }
+}

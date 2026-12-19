@@ -1,0 +1,9 @@
+{
+  "id": "NEW-002",
+  "title": "Checkout failing with 500 errors",
+  "source": "user_report",
+  "reporter": "oncall-sre-raj",
+  "reported_at": "2026-12-18T10:18:00Z",
+  "service": "checkout",
+  "description": "Since about 10:10 UTC many users in us-east get HTTP 500 on /cart/total and cannot see their cart total, so they cannot place orders. Error rate dashboard shows a sharp spike."
+}

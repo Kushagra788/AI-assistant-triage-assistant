@@ -1,0 +1,9 @@
+{
+  "id": "H02",
+  "title": "orders-db nightly backup job failing",
+  "source": "user_report",
+  "reporter": "eng-chen",
+  "reported_at": "2026-12-18T09:15:00Z",
+  "service": "orders-db",
+  "description": "The nightly backup job for orders-db has failed three nights in a row with 'snapshot quota exceeded'. We currently have no recent restorable backup. No customer impact yet."
+}

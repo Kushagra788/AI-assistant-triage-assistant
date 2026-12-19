@@ -1,0 +1,7 @@
+.env
+__pycache__/
+traces/*.jsonl
+.venv/
+.pytest_cache/
+out/
+evals/results-*.json

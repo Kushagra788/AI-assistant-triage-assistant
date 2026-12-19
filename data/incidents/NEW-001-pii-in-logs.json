@@ -1,0 +1,9 @@
+{
+  "id": "NEW-001",
+  "title": "Customer emails and phone numbers visible in notification logs",
+  "source": "support",
+  "reporter": "support-agent-maya",
+  "reported_at": "2026-12-18T10:20:00Z",
+  "service": null,
+  "description": "While debugging a delivery complaint I searched Kibana and the notification service debug logs contain full customer email addresses and phone numbers in plain text. Looks like it started this morning. I haven't shared screenshots anywhere."
+}

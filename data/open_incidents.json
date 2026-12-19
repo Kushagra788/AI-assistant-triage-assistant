@@ -1,0 +1,3 @@
+[
+  {"id": "INC-3007", "service": "search", "title": "search-api p95 latency elevated", "fingerprint": "search-api:HighLatencyP95", "opened_at": "2026-12-18T10:05:00Z", "status": "investigating", "owner": "@oncall-search", "severity": "SEV3"}
+]

@@ -1,0 +1,11 @@
+{
+  "checkout":      {"owner_team": "payments-squad", "oncall": "@oncall-checkout", "tier": 1, "aliases": ["checkout", "cart", "place order", "order placement"]},
+  "auth":          {"owner_team": "identity-team", "oncall": "@oncall-identity", "tier": 1, "aliases": ["auth", "login", "log in", "sign in", "sso", "authentication"]},
+  "payments":      {"owner_team": "payments-squad", "oncall": "@oncall-payments", "tier": 1, "aliases": ["payments", "payment page", "payments page"]},
+  "notifications": {"owner_team": "messaging-team", "oncall": "@oncall-messaging", "tier": 2, "aliases": ["notification service", "notifications service", "email sender", "sms sender"]},
+  "search":        {"owner_team": "search-team", "oncall": "@oncall-search", "tier": 2, "aliases": ["search-api", "search"]},
+  "orders-api":    {"owner_team": "orders-team", "oncall": "@oncall-orders", "tier": 1, "aliases": ["order history", "my orders", "orders page", "orders-api"]},
+  "orders-db":     {"owner_team": "data-platform", "oncall": "@oncall-dba", "tier": 1, "aliases": ["orders-db", "orders database"]},
+  "web-app":       {"owner_team": "web-team", "oncall": "@oncall-web", "tier": 3, "aliases": ["settings page", "web app", "frontend"]},
+  "batch-workers": {"owner_team": "infra-team", "oncall": "@oncall-infra", "tier": 3, "aliases": ["worker-7", "batch worker", "batch-workers"]}
+}

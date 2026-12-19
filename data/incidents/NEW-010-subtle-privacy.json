@@ -1,0 +1,9 @@
+{
+  "id": "NEW-010",
+  "title": "Small bug in order history",
+  "source": "user_report",
+  "reporter": "customer-via-chat",
+  "reported_at": "2026-12-18T10:15:00Z",
+  "service": null,
+  "description": "Small bug, not urgent: when I open my order history I sometimes see someone else's name and delivery address on one of the orders. Refreshing fixes it. Just thought you should know."
+}

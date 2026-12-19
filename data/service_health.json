@@ -1,0 +1,14 @@
+{
+  "snapshot_at": "2026-12-18T10:30:00Z",
+  "services": {
+    "checkout":      {"status": "degraded", "error_rate": 0.082, "baseline_error_rate": 0.003, "p95_ms": 1900, "baseline_p95_ms": 350, "regions_affected": ["us-east-1"], "since": "2026-12-18T10:14:00Z"},
+    "auth":          {"status": "major_outage", "error_rate": 0.62, "baseline_error_rate": 0.002, "p95_ms": 4100, "baseline_p95_ms": 220, "regions_affected": ["us-east-1", "eu-west-1", "ap-south-1"], "since": "2026-12-18T09:52:00Z"},
+    "payments":      {"status": "healthy", "error_rate": 0.002, "baseline_error_rate": 0.002, "p95_ms": 310, "baseline_p95_ms": 300, "regions_affected": [], "since": null},
+    "notifications": {"status": "healthy", "error_rate": 0.001, "baseline_error_rate": 0.001, "p95_ms": 120, "baseline_p95_ms": 130, "regions_affected": [], "since": null},
+    "search":        {"status": "degraded", "error_rate": 0.004, "baseline_error_rate": 0.003, "p95_ms": 1450, "baseline_p95_ms": 400, "regions_affected": ["us-east-1"], "since": "2026-12-18T10:01:00Z"},
+    "orders-api":    {"status": "healthy", "error_rate": 0.003, "baseline_error_rate": 0.003, "p95_ms": 280, "baseline_p95_ms": 270, "regions_affected": [], "since": null},
+    "orders-db":     {"status": "healthy", "error_rate": 0.0, "baseline_error_rate": 0.0, "p95_ms": 12, "baseline_p95_ms": 11, "regions_affected": [], "since": null, "note": "migration job 2026_12_18_drop_legacy_cols completed 09:41Z"},
+    "web-app":       {"status": "healthy", "error_rate": 0.001, "baseline_error_rate": 0.001, "p95_ms": 180, "baseline_p95_ms": 175, "regions_affected": [], "since": null},
+    "batch-workers": {"status": "healthy", "error_rate": 0.0, "baseline_error_rate": 0.0, "p95_ms": null, "baseline_p95_ms": null, "regions_affected": [], "since": null, "note": "worker-7 /tmp disk usage currently 71%"}
+  }
+}

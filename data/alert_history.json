@@ -1,0 +1,4 @@
+{
+  "batch-workers:DiskUsageHigh:worker-7": {"fires_last_24h": 14, "auto_resolved_last_24h": 14, "median_duration_min": 4, "threshold": "80% on /tmp"},
+  "search-api:HighLatencyP95": {"fires_last_24h": 2, "auto_resolved_last_24h": 1, "median_duration_min": 25, "threshold": "p95 > 1200ms for 5m"}
+}

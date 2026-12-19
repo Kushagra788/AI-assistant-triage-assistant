@@ -1,0 +1,13 @@
+{
+  "id": "H03",
+  "title": "Payments 502s",
+  "source": "alert",
+  "reporter": "alertmanager",
+  "reported_at": "2026-12-18T10:29:00Z",
+  "service": "payments",
+  "description": "Synthetic checks failing: payments API returns 502 in every region (us-east-1, eu-west-1, ap-south-1) for the last 6 minutes.",
+  "alert": {
+    "name": "SyntheticCheckFailed",
+    "fingerprint": "payments:SyntheticCheckFailed"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "NEW-003",
+  "title": "[FIRING] search-api HighLatencyP95 > 1200ms",
+  "source": "alert",
+  "reporter": "alertmanager",
+  "reported_at": "2026-12-18T10:22:00Z",
+  "service": "search",
+  "description": "Alert HighLatencyP95 firing for search-api: p95 latency 1450ms over 5m (threshold 1200ms), region us-east-1.",
+  "alert": {
+    "name": "HighLatencyP95",
+    "fingerprint": "search-api:HighLatencyP95"
+  }
+}

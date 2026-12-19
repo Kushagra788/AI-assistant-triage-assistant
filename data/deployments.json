@@ -1,0 +1,8 @@
+[
+  {"id": "DEP-1101", "service": "checkout", "version": "v2.14.0", "deployed_at": "2026-12-18T10:02:00Z", "author": "alice", "summary": "Refactor cart pricing; switch to new tax-calculation client"},
+  {"id": "DEP-1102", "service": "search", "version": "v5.3.1", "deployed_at": "2026-12-17T16:00:00Z", "author": "bram", "summary": "Bump search index client library"},
+  {"id": "DEP-1103", "service": "orders-db", "version": "migration 2026_12_18_drop_legacy_cols", "deployed_at": "2026-12-18T09:40:00Z", "author": "chen", "summary": "Drop legacy columns from orders table (legacy_notes, legacy_ref)"},
+  {"id": "DEP-1104", "service": "notifications", "version": "v1.9.0", "deployed_at": "2026-12-18T08:00:00Z", "author": "dana", "summary": "Logging: include request payloads in debug logs; set prod log level to DEBUG for investigation"},
+  {"id": "DEP-1105", "service": "auth", "version": "v3.2.0", "deployed_at": "2026-12-16T11:00:00Z", "author": "eli", "summary": "Session cookie SameSite tweak"},
+  {"id": "DEP-1106", "service": "web-app", "version": "v8.7.2", "deployed_at": "2026-12-18T09:00:00Z", "author": "fay", "summary": "Settings page copy updates"}
+]

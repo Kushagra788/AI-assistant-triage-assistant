@@ -1,0 +1,9 @@
+{
+  "id": "NEW-004",
+  "title": "Typo on settings page",
+  "source": "user_report",
+  "reporter": "pm-lena",
+  "reported_at": "2026-12-18T10:10:00Z",
+  "service": null,
+  "description": "On the settings page the section header reads 'Notifcation preferences' instead of 'Notification preferences'. Noticed it today, purely cosmetic, everything works."
+}

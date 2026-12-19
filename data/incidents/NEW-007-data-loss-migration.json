@@ -1,0 +1,9 @@
+{
+  "id": "NEW-007",
+  "title": "Order history empty after orders-db migration",
+  "source": "user_report",
+  "reporter": "eng-chen",
+  "reported_at": "2026-12-18T10:30:00Z",
+  "service": "orders-db",
+  "description": "After this morning's orders-db migration, the order history page shows empty notes for older orders and the legacy_notes column is gone. Some customers are asking where their order notes went. Not sure how many orders are affected."
+}
